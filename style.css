@@ -1,0 +1,115 @@
+:root {
+  --bg: #f4f4f4;
+  --text: #222;
+  --card: #fff;
+  --accent: #007bff;
+}
+
+.dark {
+  --bg: #181818;
+  --text: #eee;
+  --card: #242424;
+  --accent: #00bcd4;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.Light {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: var(--card);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+  padding: 1rem 2rem;
+}
+
+.form-section {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.form-section input,
+.form-section select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.task-list {
+  grid-column: 1 / 2;
+  margin-top: 1rem;
+}
+
+.task {
+  background-color: var(--card);
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task.done {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.stats {
+  background: var(--card);
+  padding: 1rem;
+  border-radius: 8px;
+  height: fit-content;
+}
+
+.stats-box p {
+  margin: 0.5rem 0;
+}
+.NewTask {
+  background: #b8ce3e;
+  color: white;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 6px;
+  opacity: 0.5;
+  transform: translateY(10px);
+  transition: 0.3s ease;
+}
+.NewTask.show {
+  opacity: 1;
+  transform: translateY(0);
+}
